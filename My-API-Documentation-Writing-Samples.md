@@ -28,6 +28,11 @@ what you can do what this particular API ?
 
 You can use this API to do things such as check balances, search charges, and search customers.
 
+### Balance 
+You can use the balance request to find out the amount available on a credit card.  
+
+`GET `operation is possible only for this request: 
+End-point for this operation -> `{{baseUrl}}/v1/balance`
 
 
 
