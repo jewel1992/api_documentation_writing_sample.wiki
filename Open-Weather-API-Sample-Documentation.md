@@ -30,12 +30,15 @@ Current Weather
 
 **Endpoint**: '/forecast'
 
-Method: GET
+Method:`GET`
 URL Params:
 * Required: {lat} , {lon}, & {API key}
 * Success Response: 
  code: 200 OK
- Content: See JSON schema example below
+  * Content: See JSON schema example below
+* Error Response: 
+ code: 400 Bad Request
+  * Content: `"message": "Nothing to geocode"`
 
 
 
