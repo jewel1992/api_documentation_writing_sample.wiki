@@ -90,6 +90,23 @@ Translation is applied to the city name and description fields.
 * Example Request: 
 `http://api.openweathermap.org/data/2.5/forecast?id=524901&lang={lang}`
 
+## Error Handling
+
+Open Weather API uses standard status codes to indicate the success or failure of a request. If an error occurs, the API will return an appropriate status code along with a JSON-formatted error message.
+
+## Best Practices
+
+*  Limit API calls to once every 10 minutes per location to ensure optimal performance.
+*  Utilize the designated endpoint (api.openweathermap.org) for free API calls and refrain from using the server's IP address. For utilize the designated endpoint (api.openweathermap.org) for free API calls and refrain from using the server's IP address. 
+
+
+
+
+
+
+
+
+
 
 
 
