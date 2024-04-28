@@ -14,10 +14,12 @@ Technical writing sample for an API
 
 ## Introduction
 Why is this API useful ?
+
 This API allows you to get the 5-day forecast anywhere on the globe. The forecast will update every 3 hours using geographic coordinates. 
 
 *  How to connect to the Open Weather API
-To connect to the Open Weather API, you need to use the https://home.openweathermap.org/users/sign_up link to create an account to get full access. 
+
+   To connect to the Open Weather API, you need to use the https://home.openweathermap.org/users/sign_up link to create an account to get full access. 
 
 ## Authentication
 After creating an account you will hover over your user name and select 'My API keys' to access your API. Once you have an API key, include it as a query parameter in your API requests.
@@ -60,8 +62,6 @@ API key.
 ![weather](https://github.com/jewel1992/api_documentation_writing_sample/assets/37346657/ec96b9be-5f99-4b97-a2f2-cc2ac827d287)
 
 ## Optional Parameters
-
-URL parameters:
 
 **units**
 
