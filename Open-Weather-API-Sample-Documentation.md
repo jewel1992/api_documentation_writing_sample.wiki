@@ -4,11 +4,12 @@ Technical writing sample for an API
 ## Table of Contents
 1. Introduction
 2. Authentication
-3. Endpoints
-4. Error Handling
-5. Best Practices
-6. Additional Resources
-7. Release Notes
+3. Endpoint
+4. Optional Parameters
+5. Error Handling
+6. Best Practices
+7. Additional Resources
+8. Release Notes
 
 
 ## Introduction
@@ -33,9 +34,17 @@ Current Weather
 ![get ](https://github.com/jewel1992/api_documentation_writing_sample/assets/37346657/90dc71db-a104-4ef4-b46d-177849965064)
 
 
-Method:`GET`
-URL Params:
-* Required: {lat} , {lon}, & {API key}
+Required URL Parameters: {lat}, {lon}, & {appid}.
+
+**lat**
+ Shows latitude.
+
+**lon**
+Shows longitude.
+
+**appid**
+API key. 
+
 * Success Response: 
  code: 200 OK
   * Content: See JSON schema example below
@@ -50,8 +59,45 @@ URL Params:
 
 ![weather](https://github.com/jewel1992/api_documentation_writing_sample/assets/37346657/ec96b9be-5f99-4b97-a2f2-cc2ac827d287)
 
+## Optional Parameters
 
-***
+URL parameters:
+
+**units**
+
+Units of measurement. standard, metric and imperial units are available. If you do not use the units parameter, standard units will be applied by default.
+* Example Request:
+`https://api.openweathermap.org/data/2.5/forecast?lat=57&lon=-2.15&appid={API key}&units=metric`
 
 
-                
+**mode**
+
+Response format. JSON format is used by default. To get data in XML format use mode=xml.
+* Example Request:
+`api.openweathermap.org/data/2.5/weather?q=London&mode=xml`
+
+**cnt**
+
+A number of timestamps, which will be returned in the API response. 
+* Example Request: 
+`https://api.openweathermap.org/data/2.5/forecast?lat=57&lon=-2.15&cnt=3&appid={API key}`
+
+**lang**
+
+You can use the lang parameter to get the output in your language.
+Translation is applied to the city name and description fields.
+
+* Example Request: 
+`http://api.openweathermap.org/data/2.5/forecast?id=524901&lang={lang}`
+
+
+
+
+
+
+
+
+
+
+
+
