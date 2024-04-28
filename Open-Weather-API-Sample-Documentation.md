@@ -103,6 +103,18 @@ Open Weather API uses standard status codes to indicate the success or failure o
 
 [FAQS](https://openweathermap.org/faq): Frequently asked questions about OpenWeather API.
 
+[API Collections](https://openweathermap.org/api#pro) : Additional API Collections for developers.
+
+## Release Notes
+
+Version 1.0 - January 2022
+
+* Initial release of OpenWeather API.
+* Retrieves 5 day forecast for any location on the globe
+* JSON and XML formats
+
+
+
 
 
 
