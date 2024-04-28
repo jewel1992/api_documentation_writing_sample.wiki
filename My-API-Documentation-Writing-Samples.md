@@ -1,8 +1,8 @@
-This is the technical writing portfolio of Jeweldeen Phoenix.
+This is a piece of the technical writing portfolio of Jeweldeen Phoenix.
 
 # Sample Stripe API Documentation
 ## Introduction 
-   what is Stripe? what's this API all about ?
+   How do we use this API ?
 ## How to connect to the Stripe API
  To connect to the Stripe API, you need use the https://api.stripe.com base URL.
 You also need to register for an account on stripe.com, to be able to get full access.
